@@ -18,7 +18,7 @@ A. This is a known issue that has been difficult to reproduce. The current worka
 ##### Q. When I try to use CBLoader I receive this error (or similar)
 `'Access to the path 'C:\Program Files (x86)\Wizards of the Coast\Character Builder\CharBuilderFull_p\combined.dnd40.main' is denied.'`
 
-A. This is a known issue with `v1.1.2` of CBLoader on some systems. The current workaround is to right click CBLoader.exe and choose 'Run as Administrator'. This has been resolved in Version `1.1.3`. **Current version of CBLoader is [v1.3.2b4](https://github.com/CBLoader/CBLoader/raw/master/Releases/CBLoader%201.3.2b4.zip)
+A. This is a known issue with `v1.1.2` of CBLoader on some systems. The current workaround is to right click CBLoader.exe and choose 'Run as Administrator'. This has been resolved in Version `1.1.3`. **Current version of CBLoader is [v1.3.2b4](https://github.com/CBLoader/CBLoader/raw/master/Releases/CBLoader%201.3.2b4.zip)**
 
 ##### Q. What the hell is the LCB?
 A. Its an acronym people are using for the old Offline Character Builder, or as it is now known, the _**Legacy Character Builder*__. Yes, I had to stop and think about that for a little while okay.
