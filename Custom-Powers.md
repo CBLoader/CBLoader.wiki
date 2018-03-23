@@ -1,5 +1,5 @@
 ```xml
-<RulesElement name="" type="Power" internal-id="ID_FMP_POWER_" source="" revision-date="x/x/x" >
+<RulesElement name="" type="Power" internal-id="ID_XYZ_POWER_" source="" revision-date="x/x/x" >
       <Category> </Category>
       <Prereqs> </Prereqs>
       <print-prereqs> </print-prereqs>
