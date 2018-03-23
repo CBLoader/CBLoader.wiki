@@ -1,5 +1,5 @@
 ```xml
-<RulesElement name="Feat Name" type="Feat" internal-id="ID_FMP_FEAT_(NUMBER)" source="SOURCE" revision-date="x/x/x">
+<RulesElement name="Feat Name" type="Feat" internal-id="ID_XZY_FEAT_(NUMBER)" source="SOURCE" revision-date="x/x/x">
 <Category> INTERNAL IDs that will allow this feat to be selected. Usually used to show that it is a Multiclass feat. </Category>
 <Prereqs> A list of requirements for the feat. Can use Ability mods (Dex 12, or Str 15, etc). To make this feat non-selectable when something happens
 put ! in front of requirement, (ex: !ID_FMP_CLASS_WHATEVER will not allow you to take this feat if you have chose the WHATEVER class) </Prereqs>
@@ -11,8 +11,8 @@ put ! in front of requirement, (ex: !ID_FMP_CLASS_WHATEVER will not allow you to
 <specific name="type"> Displays this text in brackets after the Feat name on the right panel of Feat choice: Feat Name [Special] </specific>
 <specific name="Associated Power Info"> Shows what happens when you use a power that is listed below. </specific>
 <specific name="Associated Powers"> A list of powers changed by this feat. </specific>
-<specific name="_DisplayPowers"> ID_FMP_POWER_(NUMBER) </specific>
-This will display the power ID_FMP_POWER_(NUMBER) in the feat pane.
+<specific name="_DisplayPowers"> ID_XYZ_POWER_(NUMBER) </specific>
+This will display the power ID_XYZ_POWER_(NUMBER) in the feat pane.
 <rules>
 SEE BELOW
 </rules>
@@ -31,9 +31,9 @@ Detailed text explaining what the feat does and what it changes.
 <statadd name="weapon:attack" value="+Feat Name" type="Feat" requires="Feat Name" />
 ```
 
-## Grant the power ID_FMP_POWER_(NUMBER). You can also input the Power's name, but it has to be exactly the same as name="WHATEVER'.
+## Grant the power ID_XYZ_POWER_(NUMBER). You can also input the Power's name, but it has to be exactly the same as name="WHATEVER'.
 ```xml
-<grant name="ID_FMP_POWER_(NUMBER)" type="Power" />
+<grant name="ID_XYZ_POWER_(NUMBER)" type="Power" />
 ```
 
 ## Adds 2 to a various Skill. Replace Skill with Thievery, for instance, to add 2 to Thievery. Will work for any skill. Also works: AC, Reflex Defense, Will Defense, Fortitude Defense, etc.
