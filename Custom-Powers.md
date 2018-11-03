@@ -39,7 +39,7 @@ ID_INTERNAL_CATEGORY_AT-WILL_USAGE will change the color of the power in the cha
 
 The next categories usually deal with what it is attached to. If you are adding a power to a specific class, you need to put the internal-id for that class in here. If you're adding a power to a Paragon Path or Epic Destiny, you need to put that internal-id in here. Multiple classes just have multiple internal-ids here. As you can see, the class here is ID_FMP_CLASS_129, which, if we search in the .main file, is the Avenger class. So this power, Bond of Censure is an at will power for the Avenger class.
 
-The next categories are keywords for the attack. The keywords for this attack are Charm, Divine, Implement, and Radiant, and their corresponding categories are ID_FMP_CATEGORY_6, ID_FMP_CATEGORY_32, ID_FMP_CATEGORY_25, and ID_FMP_CATEGORY_2. When you add keywords to your power, you need to make sure that the corresponding keyword category is in here. The full list is here.
+The next categories are keywords for the attack. The keywords for this attack are Charm, Divine, Implement, and Radiant, and their corresponding categories are ID_FMP_CATEGORY_6, ID_FMP_CATEGORY_32, ID_FMP_CATEGORY_25, and ID_FMP_CATEGORY_2. When you add keywords to your power, you need to make sure that the corresponding keyword category is in here. The full list is [here](https://github.com/CBLoader/CBLoader/wiki/Category-Reference).
 
 After keyword is the action category. There are several options here, the most common are:
 * Standard Action: ID_INTERNAL_CATEGORY_STANDARD_ACTION
