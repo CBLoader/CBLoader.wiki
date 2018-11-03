@@ -1,0 +1,191 @@
+A reference list for the different ID tags that show up within <category> nodes.
+
+# Class Tags
+ID | Description
+--- | ---
+ID_FMP_CLASS_1 | (EMPTY)
+ID_FMP_CLASS_2 | Cleric
+ID_FMP_CLASS_3 | Fighter
+ID_FMP_CLASS_4 | Paladin
+ID_FMP_CLASS_5 | Ranger
+ID_FMP_CLASS_6 | Rogue
+ID_FMP_CLASS_7 | Warlock
+ID_FMP_CLASS_8 | Warlord
+ID_FMP_CLASS_9 | Wizard
+ID_FMP_CLASS_53 | Swordmage
+ID_FMP_CLASS_104 | Bard
+ID_FMP_CLASS_124 | Battlemind
+ID_FMP_CLASS_125 | Artificer
+ID_FMP_CLASS_126 | Druid
+ID_FMP_CLASS_127 | Invoker
+ID_FMP_CLASS_128 | Sorcerer
+ID_FMP_CLASS_129 | Avenger
+ID_FMP_CLASS_134 | Warden
+ID_FMP_CLASS_147 | Shaman
+ID_FMP_CLASS_148 | Barbarian
+ID_FMP_CLASS_362 | Monk
+ID_FMP_CLASS_437 | Psion
+ID_FMP_CLASS_466 | Assassin
+ID_FMP_CLASS_472 | Seeker
+ID_FMP_CLASS_529 | Ardent
+ID_FMP_CLASS_602 | Runepriest
+
+# Keyword Tags
+ID | Description
+--- | ---
+ID_FMP_CATEGORY_1 | Cold
+ID_FMP_CATEGORY_2 | Radiant
+ID_FMP_CATEGORY_3 | Fire
+ID_FMP_CATEGORY_4 | (EMPTY)
+ID_FMP_CATEGORY_5 | Acid
+ID_FMP_CATEGORY_6 | Charm
+ID_FMP_CATEGORY_7 | Fear
+ID_FMP_CATEGORY_8 | Force
+ID_FMP_CATEGORY_9 | Healing
+ID_FMP_CATEGORY_10 | Illusion
+ID_FMP_CATEGORY_11 | Lightning
+ID_FMP_CATEGORY_12 | Necrotic
+ID_FMP_CATEGORY_13 | Paralysis
+ID_FMP_CATEGORY_14 | Poison
+ID_FMP_CATEGORY_15 | Polymorph
+ID_FMP_CATEGORY_16 | Psychic
+ID_FMP_CATEGORY_17 | Sleep
+ID_FMP_CATEGORY_18 | (EMPTY)
+ID_FMP_CATEGORY_19 | Teleportation
+ID_FMP_CATEGORY_20 | Thunder
+ID_FMP_CATEGORY_21 | (EMPTY)
+ID_FMP_CATEGORY_22 | Reliable
+ID_FMP_CATEGORY_23 | (EMPTY)
+ID_FMP_CATEGORY_24 | Weapon
+ID_FMP_CATEGORY_25 | Implement
+ID_FMP_CATEGORY_26 | Conjuration
+ID_FMP_CATEGORY_27 | (EMPTY)
+ID_FMP_CATEGORY_28 | Stance
+ID_FMP_CATEGORY_29 | (EMPTY)
+ID_FMP_CATEGORY_30 | (EMPTY)
+ID_FMP_CATEGORY_31 | Arcane
+ID_FMP_CATEGORY_32 | Divine
+ID_FMP_CATEGORY_33 | Primal
+ID_FMP_CATEGORY_34 | (EMPTY)
+ID_FMP_CATEGORY_35 | Psionic
+ID_FMP_CATEGORY_36 | Martial
+ID_FMP_CATEGORY_37 | (EMPTY)
+ID_FMP_CATEGORY_38 | Shadow
+ID_FMP_CATEGORY_39 | Zone
+ID_FMP_CATEGORY_40 | Aura
+ID_FMP_CATEGORY_41 | (EMPTY)
+ID_FMP_CATEGORY_42 | (EMPTY)
+ID_FMP_CATEGORY_43 | (EMPTY)
+ID_FMP_CATEGORY_44 | (EMPTY)
+ID_FMP_CATEGORY_45 | (EMPTY)
+ID_FMP_CATEGORY_46 | (EMPTY)
+ID_FMP_CATEGORY_47 | Invigorating
+ID_FMP_CATEGORY_48 | Rattling
+ID_FMP_CATEGORY_49 | (EMPTY)
+ID_FMP_CATEGORY_50 | Beast Form
+ID_FMP_CATEGORY_51 | Summoning
+ID_FMP_CATEGORY_52 | Artifice
+ID_FMP_CATEGORY_53 | Rage
+ID_FMP_CATEGORY_54 | Beast
+ID_FMP_CATEGORY_55 | Special (Only used by the Son of Mercy paragon path)
+ID_FMP_CATEGORY_56 | Varies
+ID_FMP_CATEGORY_57 | Spirit
+ID_FMP_CATEGORY_58 | (EMPTY)
+ID_FMP_CATEGORY_59 | (EMPTY)
+ID_FMP_CATEGORY_60 | Full Discipline
+ID_FMP_CATEGORY_61 | Augmentable
+ID_FMP_CATEGORY_62 | Consumable
+ID_FMP_CATEGORY_63 | Gaze
+ID_FMP_CATEGORY_64 | Disease
+ID_FMP_CATEGORY_65 | Runic
+ID_FMP_CATEGORY_66 | Mount
+ID_FMP_CATEGORY_67 | Channel Divinity
+ID_FMP_CATEGORY_68 | Aura
+ID_FMP_CATEGORY_69 | Evocation
+ID_FMP_CATEGORY_70 | Enchantment
+ID_FMP_CATEGORY_71 | Transmutation
+ID_FMP_CATEGORY_72 | Necromancy
+ID_FMP_CATEGORY_73 | Nethermancy
+ID_FMP_CATEGORY_74 | Elemental
+ID_FMP_CATEGORY_75 | Bladespell
+ID_FMP_CATEGORY_76 | (EMPTY)
+ID_FMP_CATEGORY_77 | (EMPTY)
+ID_FMP_CATEGORY_78 | (EMPTY)
+
+# Misc Tags
+ID | Description
+--- | ---
+1,2,3, | The number that ends the Category string for powers is the level of the power
+ID_INTERNAL_CATEGORY_ATTACK | Denotes an attack power
+ID_INTERNAL_CATEGORY_UTILITY | Denotes a utility power
+ID_INTERNAL_CATEGORY_AT-WILL | Denotes a at-will power
+ID_INTERNAL_CATEGORY_AT-WILL_USAGE | Makes the character sheet power card green
+ID_INTERNAL_CATEGORY_ENCOUNTER | Denotes an encounter power
+ID_INTERNAL_CATEGORY_ENCOUNTER_USAGE | Makes the character sheet power card red
+ID_INTERNAL_CATEGORY_DAILY | Denotes a daily power
+ID_INTERNAL_CATEGORY_DAILY_USAGE | Makes the character sheet power card blue
+ID_INTERNAL_CATEGORY_DIVINITY | Denotes a Channel Divinity power
+
+# Action Types
+ID | Description
+--- | ---
+ID_INTERNAL_CATEGORY_STANDARD_ACTION | Denotes a power that requires a standard action
+ID_INTERNAL_CATEGORY_OPPORTUNITY_ACTION | Denotes a power that requires an opportunity action
+ID_INTERNAL_CATEGORY_MINOR_ACTION | Denotes a power that requires a minor action
+ID_INTERNAL_CATEGORY_IMMEDIATE_REACTION | Denotes an immediate reaction power
+ID_INTERNAL_CATEGORY_IMMEDIATE_INTERRUPT | Denotes an immediate interrupt power
+ID_INTERNAL_CATEGORY_FREE_ACTION | Denotes a power that requires a free action
+
+# Alternate Lines
+ID | Description
+--- | ---
+ID_INTERNAL_CATEGORY_MISS | Denotes a power with a miss effect
+
+# Skill Tags
+ID | Description
+--- | ---
+ID_FMP_SKILL_1 | Acrobatics
+ID_FMP_SKILL_2 | Arcana
+ID_FMP_SKILL_3 | Bluff
+ID_FMP_SKILL_4 | (EMPTY)
+ID_FMP_SKILL_5 | (EMPTY)
+ID_FMP_SKILL_6 | Diplomacy
+ID_FMP_SKILL_7 | Dungeoneering
+ID_FMP_SKILL_8 | Endurance
+ID_FMP_SKILL_9 | Heal
+ID_FMP_SKILL_10 | <EMPTY>
+ID_FMP_SKILL_11 | History
+ID_FMP_SKILL_12 | <EMPTY>
+ID_FMP_SKILL_13 | Insight
+ID_FMP_SKILL_14 | Intimidate
+ID_FMP_SKILL_15 | <EMPTY>
+ID_FMP_SKILL_16 | Nature
+ID_FMP_SKILL_17 | Perception
+ID_FMP_SKILL_18 | Religion
+ID_FMP_SKILL_19 | <EMPTY>
+ID_FMP_SKILL_20 | Stealth
+ID_FMP_SKILL_21 | Streetwise
+ID_FMP_SKILL_22 | <EMPTY>
+ID_FMP_SKILL_23 | Thievery
+ID_FMP_SKILL_24 | <EMPTY>
+ID_FMP_SKILL_25 | <EMPTY>
+ID_FMP_SKILL_26 | <EMPTY>
+ID_FMP_SKILL_27 | Athletics
+
+# Power Sources
+ID | Description
+--- | ---
+ID_FMP_POWER_SOURCE_1 | Martial
+ID_FMP_POWER_SOURCE_2 | Arcane
+ID_FMP_POWER_SOURCE_3 | Divine
+ID_FMP_POWER_SOURCE_4 | Primal
+ID_FMP_POWER_SOURCE_5 | Psionic
+ID_FMP_POWER_SOURCE_6 | Shadow
+
+# Roles
+ID | Description
+--- | ---
+ID_FMP_ROLE_1 | Controller
+ID_FMP_ROLE_2 | Leader
+ID_FMP_ROLE_3 | Striker
+ID_FMP_ROLE_4 | Defender
