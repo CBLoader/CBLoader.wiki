@@ -19,8 +19,8 @@ The first and most important element added by 1.2 is the <UpdateInfo> element.
 ```
 
 Note two things about the version:
-* It doesn't need to be a number. This allows you to say <Version>Playtest 4</Version>
-* CBLoader doesn't care about higher or lower. This is because of the above fact. All CBLoader cares about is that the version it has is different from the version you say it has.
+If your version is a number (eg: `<Version>1.0</Version>`), CBLoader will only update the part if the version is of a higher number.
+If your version isn't a number (eg: `<Version>Playtest 4</Version>`), CBLoader will update if the version is different.
 
 Both the Version and Part Files must be directly accessible. (This means no putting the files on mediafire, rapidshare, etc)
 
