@@ -4,7 +4,7 @@
 A. CBLoader is a tool that allows users to create their own content for the 4e Character Builder.
 
 ##### Q. What is the current version of CBLoader?
-A. [v1.3.2b4](https://github.com/CBLoader/CBLoader/raw/master/Releases/CBLoader%201.3.2b4.zip) 
+A. You can get the latest version at https://github.com/CBLoader/CBLoader/releases
 
 ##### Q. What is the CBLoader Wiki?
 A. This wiki is a resource for people to document the character builder XML data format. And to ask for/provide support in creating their own content.
