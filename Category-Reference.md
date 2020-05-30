@@ -189,3 +189,13 @@ ID_FMP_ROLE_1 | Controller
 ID_FMP_ROLE_2 | Leader
 ID_FMP_ROLE_3 | Striker
 ID_FMP_ROLE_4 | Defender
+
+# Attributes
+ID | Description
+--- | ---
+ID_FMP_ABILITY_SCORE_1	| Strength
+ID_FMP_ABILITY_SCORE_2	| Constitution
+ID_FMP_ABILITY_SCORE_3	| Dexterity
+ID_FMP_ABILITY_SCORE_4	| Intelligence
+ID_FMP_ABILITY_SCORE_5	| Wisdom
+ID_FMP_ABILITY_SCORE_6	| Charisma
