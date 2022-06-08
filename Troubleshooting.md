@@ -2,7 +2,7 @@
 
 ## Q. Character Builder/Windows Explorer crashes whenever I look at a folder with a saved character:
 
-A. This is a known bug with CBLoader 1.4.0. Please upgrade to the latest version, then [reset your file associations](https://winaero.com/reset-file-associations-windows-10/) to clean up the corrupted settings. 
+A. This was a known bug with CBLoader 1.4.0. Please upgrade to the latest version, then [reset your file associations](https://winaero.com/reset-file-associations-windows-10/) to clean up the corrupted settings. 
 
 ## Q. Why is it merging everything twice?
 
