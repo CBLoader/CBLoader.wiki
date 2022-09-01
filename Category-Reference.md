@@ -51,6 +51,41 @@ ID_FMP_CLASS_909 | Druid (Protector)
 ID_FMP_CLASS_956 | Sorcerer (Elementalist)
 ID_FMP_CLASS_958 | Wizard (Sha'ir)
 
+# Class Tags (Hybrid Classes)
+ID | Description
+--- | ---
+ID_FMP_HYBRID_CLASS_352 | Hybrid Cleric (Templar)
+ID_FMP_HYBRID_CLASS_353 | Hybrid Fighter (Weaponmaster)
+ID_FMP_HYBRID_CLASS_354 | Hybrid Paladin
+ID_FMP_HYBRID_CLASS_355 | Hybrid Ranger
+ID_FMP_HYBRID_CLASS_356 | Hybrid Rogue (Scoundrel)
+ID_FMP_HYBRID_CLASS_357 | Hybrid Swordmage
+ID_FMP_HYBRID_CLASS_358 | Hybrid Warlock
+ID_FMP_HYBRID_CLASS_359 | Hybrid Warlord (Marshal)
+ID_FMP_HYBRID_CLASS_360 | Hybrid Wizard (Arcanist)
+ID_FMP_HYBRID_CLASS_439 | Hybrid Avenger
+ID_FMP_HYBRID_CLASS_440 | Hybrid Barbarian
+ID_FMP_HYBRID_CLASS_441 | Hybrid Bard
+ID_FMP_HYBRID_CLASS_442 | Hybrid Druid
+ID_FMP_HYBRID_CLASS_443 | Hybrid Invoker
+ID_FMP_HYBRID_CLASS_444 | Hybrid Shaman
+ID_FMP_HYBRID_CLASS_445 | Hybrid Sorcerer
+ID_FMP_HYBRID_CLASS_446 | Hybrid Warden
+ID_FMP_HYBRID_CLASS_536 | Hybrid Artificer
+ID_FMP_HYBRID_CLASS_588 | Hybrid Ardent
+ID_FMP_HYBRID_CLASS_590 | Hybrid Battlemind
+ID_FMP_HYBRID_CLASS_609 | Hybrid Monk
+ID_FMP_HYBRID_CLASS_610 | Hybrid Psion
+ID_FMP_HYBRID_CLASS_611 | Hybrid Runepriest
+ID_FMP_HYBRID_CLASS_612 | Hybrid Seeker
+ID_FMP_HYBRID_CLASS_641 | Hybrid Assassin
+ID_FMP_HYBRID_CLASS_894 | Hybrid Druid (Sentinel)
+ID_CDJ_HYBRID_CLASS_40001 | Hybrid Assassin (Executioner)
+ID_CDJ_HYBRID_CLASS_40002 | Hybrid Vampire
+ID_CDJ_HYBRID_CLASS_40003 | Hybrid Paladin (Blackguard)
+ID_CDJ_HYBRID_CLASS_40004 | Hybrid Paladin (Cavalier)
+ID_CDJ_HYBRID_CLASS_40006 | Hybrid Warlock (Binder)
+
 # Keyword Tags
 ID | Description
 --- | ---
