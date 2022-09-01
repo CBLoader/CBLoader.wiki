@@ -1,17 +1,17 @@
 A reference list for the different ID tags that show up within <category> nodes.
 
-# Class Tags
+# Class Tags (Pure Classes)
 ID | Description
 --- | ---
 ID_FMP_CLASS_1 | (EMPTY)
-ID_FMP_CLASS_2 | Cleric
-ID_FMP_CLASS_3 | Fighter
+ID_FMP_CLASS_2 | Cleric (Templar)
+ID_FMP_CLASS_3 | Fighter (Weaponmaster)
 ID_FMP_CLASS_4 | Paladin
 ID_FMP_CLASS_5 | Ranger
-ID_FMP_CLASS_6 | Rogue
+ID_FMP_CLASS_6 | Rogue (Scoundrel)
 ID_FMP_CLASS_7 | Warlock
-ID_FMP_CLASS_8 | Warlord
-ID_FMP_CLASS_9 | Wizard
+ID_FMP_CLASS_8 | Warlord (Marshal)
+ID_FMP_CLASS_9 | Wizard (Arcanist)
 ID_FMP_CLASS_53 | Swordmage
 ID_FMP_CLASS_104 | Bard
 ID_FMP_CLASS_124 | Battlemind
@@ -29,6 +29,27 @@ ID_FMP_CLASS_466 | Assassin
 ID_FMP_CLASS_472 | Seeker
 ID_FMP_CLASS_529 | Ardent
 ID_FMP_CLASS_602 | Runepriest
+ID_FMP_CLASS_705 | Cleric (Warpriest)
+ID_FMP_CLASS_713 | Fighter (Knight)
+ID_FMP_CLASS_716 | Fighter (Slayer)
+ID_FMP_CLASS_719 | Rogue (Thief)
+ID_FMP_CLASS_722 | Wizard (Mage)
+ID_FMP_CLASS_779 | Druid (Sentinel)
+ID_FMP_CLASS_784 | Paladin (Cavalier)
+ID_FMP_CLASS_788 | Ranger (Hunter)
+ID_FMP_CLASS_790 | Ranger (Scout)
+ID_FMP_CLASS_793 | Warlock (Hexblade)
+ID_FMP_CLASS_811 | Assassin (Executioner)
+ID_FMP_CLASS_813 | Paladin (Blackguard)
+ID_FMP_CLASS_817 | Vampire
+ID_FMP_CLASS_821 | Warlock (Binder)
+ID_FMP_CLASS_883 | Wizard (Bladesinger)
+ID_FMP_CLASS_906 | Barbarian (Berserker)
+ID_FMP_CLASS_907 | Bard (Skald)
+ID_FMP_CLASS_908 | Wizard (Witch)
+ID_FMP_CLASS_909 | Druid (Protector)
+ID_FMP_CLASS_956 | Sorcerer (Elementalist)
+ID_FMP_CLASS_958 | Wizard (Sha'ir)
 
 # Keyword Tags
 ID | Description
