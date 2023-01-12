@@ -41,7 +41,8 @@ A. You may be launching the Character Builder rather than CBLoader. Right-click 
 ## Q. When trying to install CBLoader on Windows 11, I get this error:
 ```Unhandled Exception: System.NullReferenceException: Object reference not set to an instance of an object.
    at CBInstaller.LCB.Install()
-   at CBInstaller.Program.Main(String[] args)```
+   at CBInstaller.Program.Main(String[] args)
+```
 
 Windows 11 no longer comes with all the necessary versions of older Visual C++ Redistributable. You can attempt to resolve this issue by installing the 2010 Visual C++ Redistributable from Microsoft, which you can get here: https://www.microsoft.com/en-us/download/details.aspx?id=26999
 
