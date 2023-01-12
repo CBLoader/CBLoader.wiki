@@ -49,10 +49,10 @@ Windows 11 no longer comes with all the necessary versions of older Visual C++ R
 ## Q. I am having installation problems and want to start over, or I want to completely uninstall CBLoader and the Character Builder.
 
 First, always use Windows "Add/Remove Programs" feature to remove the Character Builder, as well as "CBLoader" if it appears there, then restart your computer. If you are still finding there are problems installing, you can try removing any remnant files in the following locations. Make sure to back up any character files you have at these locations before deleting them, and make sure not to delete any folders for other Wizards of the Coast software that may be in these locations, such as "MTGA" folders for the "Magic: The Gathering: Arena" game:
-     C:\Program Files (x86)\Wizards of the Coast
-     C:\Users\[your username]\AppData\Roaming\Wizards of the Coast
-     C:\Users\[your username]\Documents\ddi
-     C:\Users\[your username]\Documents\D&D Characters
-     C:\Users\[your username]\AppData\Local\CBLoader
-     C:\Users\[your username]\AppData\Local\Wizards of the Coast
-     C:\Users\[your username]\AppData\Roaming\CBLoader
+* `C:\Program Files (x86)\Wizards of the Coast`
+* `C:\Users\[your username]\AppData\Roaming\Wizards of the Coast`
+* `C:\Users\[your username]\Documents\ddi`
+* `C:\Users\[your username]\Documents\D&D Characters`
+* `C:\Users\[your username]\AppData\Local\CBLoader`
+* `C:\Users\[your username]\AppData\Local\Wizards of the Coast`
+* `C:\Users\[your username]\AppData\Roaming\CBLoader`
