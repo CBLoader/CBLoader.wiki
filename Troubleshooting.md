@@ -21,19 +21,6 @@ Basically, if your files are merging twice, remove that folder from your config 
 </Settings>
 ```
 
-## Q. I see the following error:
-```
-ERROR:
-Error decrypting the rules file. This usually indicates a key problem. Check into using a keyfile!
-```
-
-A. This can be caused by one of two issues, an improperly installed character builder or an out of date .encrypted file. If you are getting this error after copying character builder to a new machine, check into the `-r` and `-k` [[command-line options|Command-line-Reference]]. Alternatively, if you are getting this error, but are having no problem loading regular character builder you very likely have the incorrect .encrypted file in your character builder folder. We have not resolved the exact cause for this, but it is likely that the character builder is working with a different .encrypted than the one in the character builder directory when it loads. If this is happening to you, let us know -- perhaps you can help us debug the issue! In the mean time, if you can locate an up to date .encrypted file from someone, you should be able to copy that into the cbloader directory and things should start working.
-
-## Q. When I try to use CBLoader I receive this error (or similar)
-`'Access to the path 'C:\Program Files (x86)\Wizards of the Coast\Character Builder\CharBuilderFull_p\combined.dnd40.main' is denied.'`
-
-A. This is a known issue with `v1.1.2` of CBLoader on some systems. Please upgrade to the latest version, it was resolved in Version `1.1.3`.
-
 ## Q. When I launch CBLoader, I can only build characters up to level 3, and a lot of content is missing
 
 A. You may be launching the Character Builder rather than CBLoader. Right-click on the shortcut and look at the "Target". If it ends with `CharacterBuilder.exe`, delete that shortcut and do not use it. Create a new shortcut to the file `%APPDATA%\CBLoader\CBInstaller.exe`. You may need to use the full path, which can vary on your system, but should be `C:\Users\[your username]\AppData\Roaming\CBLoader\CBInstaller.exe`. If you cannot see the AppData folder, you will need to edit your Explorer View settings to enable "Show Hidden files and folders".
@@ -56,3 +43,16 @@ First, always use Windows "Add/Remove Programs" feature to remove the Character 
 * `C:\Users\[your username]\AppData\Local\CBLoader`
 * `C:\Users\[your username]\AppData\Local\Wizards of the Coast`
 * `C:\Users\[your username]\AppData\Roaming\CBLoader`
+
+## Q. I see the following error:
+```
+ERROR:
+Error decrypting the rules file. This usually indicates a key problem. Check into using a keyfile!
+```
+
+A. This can be caused by one of two issues, an improperly installed character builder or an out of date .encrypted file. If you are getting this error after copying character builder to a new machine, check into the `-r` and `-k` [[command-line options|Command-line-Reference]]. Alternatively, if you are getting this error, but are having no problem loading regular character builder you very likely have the incorrect .encrypted file in your character builder folder. We have not resolved the exact cause for this, but it is likely that the character builder is working with a different .encrypted than the one in the character builder directory when it loads. If this is happening to you, let us know -- perhaps you can help us debug the issue! In the mean time, if you can locate an up to date .encrypted file from someone, you should be able to copy that into the cbloader directory and things should start working.
+
+## Q. When I try to use CBLoader I receive this error (or similar)
+`'Access to the path 'C:\Program Files (x86)\Wizards of the Coast\Character Builder\CharBuilderFull_p\combined.dnd40.main' is denied.'`
+
+A. This is a known issue with `v1.1.2` of CBLoader on some systems. Please upgrade to the latest version, it was resolved in Version `1.1.3`.
