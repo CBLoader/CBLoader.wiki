@@ -25,6 +25,14 @@ Basically, if your files are merging twice, remove that folder from your config 
 
 A. You may be launching the Character Builder rather than CBLoader. Right-click on the shortcut and look at the "Target". If it ends with `CharacterBuilder.exe`, delete that shortcut and do not use it. Create a new shortcut to the file `%APPDATA%\CBLoader\CBInstaller.exe`. You may need to use the full path, which can vary on your system, but should be `C:\Users\[your username]\AppData\Roaming\CBLoader\CBInstaller.exe`. If you cannot see the AppData folder, you will need to edit your Explorer View settings to enable "Show Hidden files and folders".
 
+## Q. I'm getting an error HRESULT: 0x... (E_HANDLE)
+
+A. This is a catch-all error coming up from Windows. The number in question is the important detail about the error.
+
+Currently known errors:
+* `0x80070006`: CBLoader is currently being scanned by your virus scanner.  Give it a few seconds, then relaunch.
+
+
 ## Q. When trying to install CBLoader on Windows 11, I get this error:
 ```Unhandled Exception: System.NullReferenceException: Object reference not set to an instance of an object.
    at CBInstaller.LCB.Install()
